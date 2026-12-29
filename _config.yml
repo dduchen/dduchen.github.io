@@ -13,7 +13,7 @@ title                    : "Dylan Duchen, PhD, MPH"
 title_separator          : "-"
 name                     : &name "Dylan Duchen"
 description              : &description "Dylan Duchen: statistical genetics, computational immunology, and bioinformatics consulting"
-url                      : https://ddbio.co
+url                      : https://dduchen.github.io # switch to https://ddbio.co (and add CNAME) once DNS points to GitHub
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "dduchen/dduchen.github.io"

@@ -1,0 +1,24 @@
+# Research projects shown on /projects/. Keep descriptions short; link out for detail.
+- title: "Germline IG/TCR genotyping with genome graphs"
+  description: "Graph-based genotyping and variant calling across the immunoglobulin and T-cell receptor loci from standard short-read whole-genome sequencing. Manuscript in preparation."
+  tags: [immunogenomics, genome graphs, AIRR]
+  code:
+- title: "Adaptive immune receptor-wide association studies"
+  description: "An association framework for multi-allelic, structurally variable immune-receptor loci, combining variant-, allele- and gene-level tests. Applied first to type 1 diabetes."
+  tags: [statistical genetics, AIRR, T1D]
+  code:
+- title: "Metagenomic pangenome graphs"
+  description: "Assembling minimally fragmented pangenome graphs from diverse viral populations, and using graph topology as a quantitative readout of within-host diversity."
+  tags: [pangenomics, virome, metagenomics]
+  paper: https://doi.org/10.64898/2026.10.29.762972
+  code:
+- title: "HBV sequence variation graph"
+  description: "A hepatitis B virus variation graph that improves read alignment and builds sample-specific consensus sequences across genotypes."
+  tags: [viral genomics, vg]
+  paper: https://doi.org/10.1371/journal.pone.0301069
+  code:
+- title: "Exposure misclassification in infectious-disease GWAS"
+  description: "Shows how population-based controls with unknown pathogen exposure can bias GWAS signals in biobank-scale studies, and how to reduce that bias."
+  tags: [GWAS, study design, UK Biobank]
+  paper: https://doi.org/10.1016/j.ajhg.2022.12.013
+  code:

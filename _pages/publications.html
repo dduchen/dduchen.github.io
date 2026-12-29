@@ -5,32 +5,27 @@ permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
 {% include base_path %}
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
+<p>Also on <a href="{{ site.author.orcid }}">ORCID</a> and <a href="{{ site.author.pubmed }}">PubMed</a>. Download all as <a href="{{ base_path }}/files/duchen_publications.bib">BibTeX</a>.</p>
+
+{% for category in site.publication_category %}
+  {% assign pubs = site.publications | where: "category", category[0] | sort: "date" | reverse %}
+  {% if pubs.size > 0 %}
+  <h2>{{ category[1].title }}</h2>
+  <ol class="dd-pubs">
+    {% for post in pubs %}
+    <li>
+      {{ post.citation }}
+      <div class="dd-pubs__links">
+        {% if post.doi %}<a href="https://doi.org/{{ post.doi }}">DOI</a>{% endif %}
+        {% if post.paperurl %}<a href="{{ base_path }}{{ post.paperurl }}">PDF</a>{% endif %}
+        {% if post.pubmed %}<a href="{{ post.pubmed }}">PubMed</a>{% endif %}
+        {% if post.code %}<a href="{{ post.code }}">Code</a>{% endif %}
+        {% if post.app %}<a href="{{ post.app }}">App</a>{% endif %}
+      </div>
+    </li>
     {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
-
-
-
+  </ol>
+  {% endif %}
+{% endfor %}

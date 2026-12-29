@@ -1,0 +1,13 @@
+{% assign c = include.item %}
+<div class="dd-card">
+  {% if c.image %}<img src="{{ c.image | relative_url }}" alt="{{ c.title }} screenshot" loading="lazy">{% endif %}
+  {% if c.kind %}<p class="dd-card__kind">{{ c.kind }}</p>{% endif %}
+  <h3>{% if c.url %}<a href="{{ c.url }}">{{ c.title }}</a>{% else %}{{ c.title }}{% endif %}</h3>
+  {% if c.tags %}<ul class="dd-tags">{% for t in c.tags %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
+  <p>{{ c.description }}</p>
+  <div class="dd-card__links">
+    {% if c.url %}<a class="dd-btn dd-btn--solid" href="{{ c.url }}">Launch app</a>{% endif %}
+    {% if c.paper %}<a class="dd-btn dd-btn--ghost" href="{{ c.paper | relative_url }}">Paper</a>{% endif %}
+    {% if c.code %}<a class="dd-btn dd-btn--ghost" href="{{ c.code }}">Code</a>{% endif %}
+  </div>
+</div>

@@ -1,0 +1,23 @@
+# Interactive apps (shinyapps.io). Each entry renders as a card on /projects/.
+# Set `embed: true` on ONE app to show it live in an iframe at the top of the page.
+- title: "BIgFOOT ancestry explorer"
+  kind: "Adaptive immunogenomics research"
+  url: "https://dduchen.shinyapps.io/bigfoot_ancestry/"
+  image: /images/apps/bigfoot-ancestry.jpg
+  description: "Browse population-structure plots (e.g. principal components across 1000 Genomes samples) built from germline immune-receptor genotypes called with BIgFOOT, my graph-based genotyping approach."
+  tags: [immunogenomics, genome graphs, 1000 Genomes]
+  embed: false
+- title: "IBD biopsy transcriptome explorer"
+  kind: "Bioinformatics analysis"
+  url: "https://dduchen.shinyapps.io/gse193677_biopsy_exploration/"
+  image: /images/apps/gse193677-ibd-biopsy-explorer.jpg
+  description: "Interactive differential-expression results and dataset summaries for ~2,500 intestinal biopsy RNA-seq samples from patients with Crohn's disease, ulcerative colitis and controls (GEO GSE193677), analyzed with linear mixed models (dream) and variance partitioning."
+  tags: [RNA-seq, IBD, mixed models]
+  embed: false
+- title: "340B employer cost estimator"
+  kind: "Data science & R consulting"
+  url: "https://dduchen.shinyapps.io/nha_calculatorapp/"
+  image: /images/apps/340b-employer-cost-estimator.jpg
+  description: "A decision-support calculator that helps employer-sponsored health plans estimate the cost of 340B drug-pricing dynamics, per covered life and in total, from company-specific inputs, with a PDF export."
+  tags: [health economics, R/Shiny, decision tool]
+  embed: false
